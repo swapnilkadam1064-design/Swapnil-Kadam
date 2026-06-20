@@ -1,0 +1,6 @@
+{
+  "name": "Swapnil Graphics & Printing",
+  "description": "Premium responsive website for Swapnil Graphics & Printing, a custom graphic design and high-quality printing business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
